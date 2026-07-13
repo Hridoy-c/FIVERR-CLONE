@@ -10,6 +10,10 @@
   font-family: font3;
   src: url(./fonts/8.ttf);
 }
+@font-face {
+  font-family: font4;
+  src: url(./fonts/10.ttf);
+}
 
 * {
   margin: 0;
