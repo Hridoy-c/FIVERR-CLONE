@@ -1,0 +1,389 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+.main{
+    height: 178vh;
+    width: 100%;
+}
+.top{
+    height: 90vh;
+    width: 100%;
+    border-bottom: 1px solid rgba(80, 80, 80, 0.404);
+}
+.zonebox{
+    height: 14vh;
+    width: 100%;
+}
+
+.navhead{
+    height: 9vh;
+    width: 75%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1vw;
+
+    
+}
+
+
+.navhead .elem1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.7vw;
+}
+
+.navhead .elem1 a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-family: font2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+    font-size: 0.9vw;
+}
+.navhead h1{
+    font-size: 1.8vw;
+    font-weight: 900;
+    opacity: 0.7;
+}
+.navhead h1::after{
+    content: "";
+    width: 0.4vw;
+    height: 0.8vh;
+    background-color: rgb(0, 230, 31);
+    display: inline-block;
+    border-radius: 50%;
+    margin-left: 2px;
+}
+.navhead .elem1 i{
+    font-size: 1.4vw;
+    font-weight: 400;
+}
+.navhead .elem1 .header{
+    opacity: 1;
+}
+.navhead .elem1 .global{
+    font-size: 1.3vw;
+    padding-right: 4px;
+}
+.navhead .elem1 .join{
+    padding: 0.5vw 0.8vw;
+    border: 1.7px solid rgb(0, 230, 31);
+    border-radius: 5px;
+    color: rgb(0, 230, 31);
+    font-weight: bolder;
+}
+.navhead .elem1 .join:hover{
+    background-color: rgb(3, 56, 10);
+    color: white;
+}
+.navhead form{
+    position: relative;
+}
+.navhead form input{
+    width: 30vw;
+    height: 5.7vh;
+    border-radius: 5px;
+    border: 1px solid rgba(80, 80, 80, 0.404);
+    padding: 0 1vw;
+    overflow: hidden;
+}
+.navhead  button{
+    height: 100%;
+    width: 3.1vw;
+    position: absolute;
+    background-color: #000000;
+    border: none;
+    font-size: 1vw;
+    margin-left: -3vw;
+    color: white;
+    border-radius: 0 5px 5px 0;
+
+}
+.zonebox  .navfooter{
+    height: 5vh;
+    width: 100%;
+    border-top: 1px solid rgba(116, 116, 116, 0.274);
+    border-bottom: 1px solid rgba(116, 116, 116, 0.274);
+}
+.zonebox  .navfooter .line{
+    height: 5vh;
+    width: 73%;
+    margin: auto;
+ 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+.zonebox  .navfooter a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-family: font2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+    font-size: 0.9vw;
+}
+
+.imgbox{
+    height: 76vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.imgbox .mainimg{
+    height: 90%;
+    width: 43%;
+    border-radius: 1vw;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.411);
+}
+.imgbox .mainimg .all{
+    height: 100%;
+    width: 50%;
+
+}
+.imgbox .mainimg .all img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.imgbox .mainimg .leftimg{
+    height: 100%;
+    width: 50%;
+    background-color: blue;
+    position: relative;
+}
+.imgbox .mainimg .leftimg .overtext{
+    position: absolute;
+    top: 40%;
+    left: 64%;
+    transform: translate(-50%,-50%);
+    color: white;
+    height: 60%;
+    width: 100%;
+
+    
+}
+.imgbox .mainimg .leftimg .overtext .ibox{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vw;
+}
+.imgbox .mainimg .leftimg .overtext h1 {
+    font-size: 2vw;
+    font-weight: 500;
+    margin-bottom: 0.6vw;
+}
+.imgbox .mainimg .leftimg .overtext h3 {
+        font-size: 0.8vw;
+        padding-left: 5px;
+        
+}
+.imgbox .mainimg .leftimg .overtext h3 i{
+    font-size: 0.8vw;
+    font-weight: 400;
+    padding-right: 0.2vw;
+}
+.imgbox .mainimg .righttext .maintext{
+    height: 60%;
+    width: 85%;
+    margin: auto;
+
+}
+.imgbox .maintext h2{
+    font-size: 1.6vw;
+    font-weight: 600;
+    font-family: font2;
+    padding-top: 3vw;
+}
+.imgbox .maintext h4{
+    font-size: 0.9vw;
+    font-weight: 600;
+    font-family: font2;
+    padding-top: 0.5vw;
+    padding-bottom: 0.5vw;
+}
+.imgbox .maintext h4{
+    font-size: 0.8vw;
+    font-weight: 600;
+    font-family: font2;
+}
+.imgbox .maintext h4 a{
+    color: #000000;
+}
+
+
+
+.imgbox .maintext h5{
+    font-size: 0.8vw;
+    text-align: center;
+    font-weight: 600;
+    font-family: font2;
+    padding-top: 0.5vw;
+    padding-bottom: 0.5vw;
+}
+.goem{
+    height: 2.3vw;
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    margin-top: 0.3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+}
+.goem .af{
+    height: 100%;
+    width: 50%;
+    border-radius: 5px;
+    border: 1px solid rgba(51, 51, 51, 0.404);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1vw;
+    font-size: 0.9vw;
+    margin-left: 6px;
+
+}
+.imgbox .righttext .bottomtext{
+    height: 14%;
+    width: 85%;
+    margin: auto;
+    margin-top: 8vw;
+
+}
+
+.imgbox .righttext .bottomtext p{
+    font-size: 0.7vw;
+    line-height: 1vw;
+    opacity: 0.7;
+}
+.imgbox .righttext .bottomtext p a{
+    color: #000000;
+}
+.google{
+    height: 2.3vw;
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid rgba(51, 51, 51, 0.404);
+    margin-top: 1.3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+}
+.email{
+    height: 2.3vw;
+    width: 100%;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid rgba(51, 51, 51, 0.404);
+    margin-top: 0.5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2vw;
+}
+.google svg{
+    height: 1.3vw;
+    width: 1.3vw;
+}
+.google p{
+    font-size: 0.9vw;
+    margin-right: 3vw;
+    
+}
+.email svg{
+    height: 1.1vw;
+    width: 1.1vw;
+}
+.email p{
+    font-size: 0.9vw;
+    margin-right: 3vw;
+    display: flex;
+    margin-left: 4px;
+    
+}   
+
+.bottomtop{
+    height: 74vh;
+    width: 100%;
+    display: flex;
+    gap: 1vw;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.404);
+}
+.bottomtop .line1{
+    height: 95%;
+    width: 20%;
+}
+.bottomtop .line1 h3{
+    font-size: 0.9vw;
+}
+.bottomtop .line1 a{
+    font-size: 0.8vw;
+    color: rgba(0, 0, 0, 0.678);
+    display: block;
+    margin-top: 1vw;
+    text-decoration: none;
+    
+}
+.bottommainbox{
+    height: 83vh;
+    width: 72%;
+    margin: auto;
+    margin-top: 2.6vw;
+}
+.bottommainbox .bottombottom .footermain{
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bottommainbox .bottombottom .footermain .footerright{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+    opacity: 0.4;
+}
+.bottommainbox .bottombottom .footermain .footerleft{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+.bottommainbox .bottombottom .footermain .footerleft h5{
+    margin-top: 7px;
+    opacity: 0.4;
+}
+.bottommainbox .bottombottom .footermain .footerright button{
+    display: flex;
+    align-items: center;
+    padding: 0.3vw;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+}
+.bottommainbox .bottombottom .footermain .footerright button:hover{
+    background-color: rgba(116, 116, 116, 0.274);
+}
